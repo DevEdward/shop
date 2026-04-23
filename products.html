@@ -1,0 +1,322 @@
+<!doctype html>
+<html>
+    <head>
+        <style>
+            body{
+                 background-color:#243868;
+                 margin:0;
+                 padding:0;
+                 color:white;
+                  font-family: 'Poppins', sans-serif;
+}
+nav{
+
+    margin-top:0px;
+    display:flex;
+   
+    align-items:center;
+    padding:15px 20px;
+    z-index: 9999;
+}
+.logo{
+    font-family:'Playfair Display', serif;
+    font-size:30px;
+    font-weight: bolder;
+}
+.navbar{
+  
+  
+    text-decoration:none;
+    color:white;
+    margin-left:20px;
+    background-color:black;
+    padding:5px;
+    border-radius: 10px;
+   
+}
+
+li{
+    
+    list-style-type: none;
+     transition: 0.3s;
+}
+li:hover{
+    transform: translateY(-5px);
+}
+ul{
+     display: flex;
+}
+#links{
+   margin-right: 50px;
+}
+.tags{
+    text-align: center;
+    margin-top: 40px;
+}
+.back{
+    text-decoration: none;
+    background-color: black;
+    padding: 10px;
+    border-radius: 10px;
+    color: whitesmoke;
+}
+.all{
+     display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:15px;
+    padding:20px;
+
+}
+.wazap{
+    background-color: rgb(7, 212, 7);
+    color: whitesmoke;
+    padding: 5px;
+    border: none;
+    border-radius: 10px;
+    font-size:15px;
+    margin-bottom: 5px;
+}
+.wazap:hover{
+    transform:scale(1.1) ;
+}
+.products{
+    text-align: center;
+    background-color: #010b20;
+    border-radius: 20px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+        .products:hover{
+            transform: translateY(-5px);
+        }  
+        .floating-btn{
+    font-size:20px;
+position: fixed;
+bottom: 200px;
+right: 20px;
+padding: 15px;
+border: none;
+border-radius: 20px;
+color: whitesmoke;
+background-color:rgb(7, 212, 7);
+z-index: 10000;
+
+}
+.floating-btn:hover{
+    transform:scale(1.05)
+}  
+.up{
+    position: fixed;
+    right: 20px;
+    text-align: center;
+    bottom: 10px;
+   
+}
+.tag{
+     background-color: #111827;
+    color: whitesmoke;
+    padding: 3px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: large;
+}
+.hhh{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 100px;
+    color: gold;
+}
+@media(max-width: 1200px){
+    .all{
+         display: grid;
+         gap: 40px;
+        grid-template-columns: 800px;
+        grid-template-rows:4;
+        justify-content: center;
+    }
+}
+@media (max-width:1200px){
+    img{
+      height: 300px;
+      width: 300px;
+    }
+}
+@media (max-width:1200px){
+    h3{
+     font-size: 35px;
+      
+    }
+}
+@media (max-width:1200px){
+    .products p{
+    font-size: 30px;
+    }
+}
+@media (max-width:1200px){
+    .wazap{
+     font-size: 30px;
+    }
+}
+@media (max-width:1200px){
+    .floating-btn{
+      font-size: 35px;
+    }
+}
+@media (max-width:1200px){
+    .last{
+    font-size: 30px;
+    }
+}
+@media (max-width:1200px){
+    .tag{
+     font-size: 25px;
+    }
+}
+@media (max-width:1200px){
+    .logo{
+        font-size: 40px;
+    }
+}
+@media (max-width:1200px){
+    li{
+        font-size: 30px;
+    }
+}
+
+@media (max-width:1200px){
+     .p1{
+       font-size:40px;
+       
+         text-align: center;
+
+    }
+}
+@media (max-width:1200px){
+     .hhh{
+       font-size:80px;
+       font-weight: bolder;
+         text-align: center;
+        
+    }
+}
+@media (max-width:1200px){
+    .back{
+        font-size: 35px;
+    }
+}
+
+
+        </style>
+    </head>
+    <body>
+           <nav >
+            <p class="logo">Velour Fragrance</p>
+            <div id="links">
+                <ul>
+                    <li><a href="home.html" class="navbar" onclick="loadPage('home.html')">Home</a></li>
+                        <li><a href="products.html" class="navbar" onclick="loadPage('products.html')">Products</a></li>
+                            <li><a href="about.html" class="navbar" onclick="loadPage('about.html')">About</a></li>
+                                    <li><a href="contacts.html" class="navbar" onclick="loadPage('contacs.html')">Contacts</a></li>
+                </ul>
+            </div>
+        </nav> 
+        <h1 class="hhh">Shop All Products Here</h1>
+        <p style="text-align: center;" class="p1">Browse our full collectin and order instantly on WhatsApp</p>
+        <div class="tags"> 
+            <a href="#" class="back">All</a>
+            <a href="#" class="back">Lotions</a>
+            <a href="#" class="back">Perfumes</a>
+        </div>
+        <section class="all">
+            <div class="products">
+                  <img src="LIP.png" width="200" height="200">
+                <h3>LIP PERFUME</h3>
+                <P style="color: goldenrod;">Ksh 1,500</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20Lip-%20Ksh1,500">
+                    <button class="wazap">Order</button></a>
+            </div>
+            <div class="products">
+                  <img src="LIP2.png" width="200" height="200">
+                <h3>Lip2 PERFUME</h3>
+                <P style="color: goldenrod;">Ksh 15,000</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20Lip2-%20Ksh15,000">
+                    <button class="wazap">Order</button></a>
+            </div>
+            <div class="products">
+                  <img src="Azzaro.png" width="200" height="200">
+                <h3>AZZARO PERFUME</h3>
+                <P style="color: goldenrod;">Ksh 12,000</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20AZZARO-%20Ksh12,000">
+                    <button class="wazap">Order</button></a>
+            </div>
+            <div class="products">
+                  <img src="Creme.png" width="200" height="200">
+                <h3>CREME</h3>
+                <P style="color: goldenrod;">Ksh 9,000</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20CREME-%20Ksh9,000">
+                    <button class="wazap">Order</button></a>
+            </div>
+            <div class="products">
+                  <img src="produits.png" width="200" height="200">
+                <h3>PRODUITS</h3>
+                <P style="color: goldenrod;">Ksh 5,000</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20PRODUITS-%20Ksh5,000">
+                    <button class="wazap">Order</button></a>
+            </div>
+            <div class="products">
+                  <img src="Victoria.png" width="200" height="200">
+                <h3>VICTORIA</h3>
+                <P style="color: goldenrod;">Ksh 1,000</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20VICTORIA-%20Ksh1,000">
+                    <button class="wazap">Order</button></a>
+            </div>
+            <div class="products">
+                  <img src="SKALA.png" width="200" height="200">
+                <h3>SKALA LOTION</h3>
+                <P style="color: goldenrod;">Ksh 1,500</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20SKALA-%20Ksh1,500">
+                    <button class="wazap">Order</button></a>
+            </div>
+            <div class="products">
+                  <img src="vale.png" width="200" height="200">
+                <h3>VALENTINO</h3>
+                <P style="color: goldenrod;">Ksh 7,500</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20VALENTINO-%20Ksh7,500">
+                    <button class="wazap">Order</button></a>
+            </div>
+            <div class="products">
+                  <img src="boss.png" width="200" height="200">
+                <h3>HUGO BOSS</h3>
+                <P style="color: goldenrod;">Ksh 2,500</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20HUGO BOSS-%20Ksh2,500">
+                    <button class="wazap">Order</button></a>
+            </div>
+            <div class="products">
+                  <img src="VASELINE.png" width="200" height="200">
+                <h3>VASELINE</h3>
+                <P style="color: goldenrod;">Ksh 500</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20VASELINE-%20Ksh500">
+                    <button class="wazap">Order</button></a>
+            </div>
+            <div class="products">
+                  <img src="axes.png" width="200" height="200">
+                <h3>AXE PERFUME</h3>
+                <P style="color: goldenrod;">Ksh 1,600</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20AXEO-%20Ksh1,600">
+                    <button class="wazap">Order</button></a>
+            </div>
+            <div class="products">
+                  <img src="PALMOLIVE.png" width="200" height="200">
+                <h3>PALMOLIVE LOTION</h3>
+                <P style="color: goldenrod;">Ksh 1,500</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20PALMOLIVE-%20Ksh1,500">
+                    <button class="wazap">Order</button></a>
+            </div>
+        </section>
+         <a href="http://wa.me/254727399619?text=Hi%20I%20want%20%20to%20order">
+            <button class="floating-btn">💬Chat</button></a>
+        <p style="text-align: center;margin-top: -10px;" class="last">Need help? Click the chat  button
+             to chat with us on WhatsApp.</p>
+              <div class="up"><a href="#links" class="tag">Go to top</a></div>
+    </body>
+</html>

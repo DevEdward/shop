@@ -1,0 +1,181 @@
+<!doctype html>
+<html>
+    <head>
+        <style>
+              body{
+                 background-color:#243868;
+                 margin:0;
+                 padding:0;
+                 color:white;
+                  font-family: 'Poppins', sans-serif;
+}
+            nav{
+
+    margin-top:0px;
+    display:flex;
+   
+    align-items:center;
+    padding:15px 20px;
+    z-index: 9999;
+}
+.logo{
+    font-family:'Playfair Display', serif;
+    font-size:30px;
+    font-weight: bolder;
+}
+.navbar{
+  
+  
+    text-decoration:none;
+    color:white;
+    margin-left:20px;
+    background-color:black;
+    padding:5px;
+    border-radius: 10px;
+   
+}
+
+li{
+    
+    list-style-type: none;
+     transition: 0.3s;
+}
+li:hover{
+    transform: translateY(-5px);
+}
+ul{
+     display: flex;
+}
+#links{
+   margin-right: 50px;
+}
+h1{
+    text-align: center;
+    font-size: 50px;
+    font-weight: bolder;
+    color: rgb(247, 193, 19);
+    margin-bottom: -10px;
+}
+h2{
+    color: chartreuse;
+}
+.intros{
+    display: grid;
+    grid-template-columns:400px 400px 400px;
+    gap:20px;
+   justify-content: center;
+}
+.details{
+      text-align: center;
+      box-shadow: 0px 0px 5px rgb(5, 5, 5);
+      padding:3px;
+      border-radius: 20px;
+}
+.chat{
+    text-align: center;
+}
+.head{
+    text-align: center;font-size: small;
+}
+@media (max-width:1200px){
+    .intros{
+        display: grid;
+        gap: 40px;
+        grid-template-columns: 800px;
+        grid-template-rows: 3;
+    
+        justify-content: center;
+    }
+}
+@media (max-width:1200px){
+    .details p{
+       font-size:40px;
+         text-align: center;
+    }
+}
+@media (max-width:1200px){
+    h1{
+       font-size:100px;
+         text-align: center;
+    }
+}
+@media (max-width:1200px){
+    .head{
+       font-size:40px;
+         text-align: center;
+    }
+}
+@media (max-width:1200px){
+    .details{
+      border: 2px solid whitesmoke;
+    }
+}
+@media (max-width:1200px){
+    h2{
+       font-size:45px;
+         text-align: center;
+    }
+}
+@media (max-width:1200px){
+    .para{
+       font-size:30px;
+         text-align: center;
+    }
+}
+@media (max-width:1200px){
+    .logo{
+        font-size: 40px;
+    }
+}
+@media (max-width:1200px){
+    li{
+        font-size: 30px;
+    }
+}
+
+
+
+        </style>
+    </head>
+    <body>
+          <nav >
+            <p class="logo">Velour Fragrance</p>
+            <div id="links">
+                <ul>
+                    <li><a href="home.html" class="navbar">Home</a></li>
+                        <li><a href="products.html" class="navbar" >Products</a></li>
+                            <li><a href="about.html" class="navbar" >About</a></li>
+                                    <li><a href="contacts.html" class="navbar">Contacts</a></li>
+                </ul>
+            </div></nav>
+            <h1>Contacts</h1>
+            <p class="head">Have a question or ready to place an order?<br>
+            We're here to help reach out to us and we'll respond quickly.</p>
+            <section class="intros">
+                    <div class="details">
+                        <h2>Contact details</h2>
+                        <p>WhatsApp: +254727399619<br>
+                        Pone call: +254703309578<br>
+                    Email:velour80@gmail.com</p>
+                    </div>
+                     <div class="details">
+                        <h2>Location</h2>
+                        <p>We're based in Nairobi<br>
+                        Fast delivery available within the area</p>
+                    </div>
+                     <div class="details">
+                        <h2>Business Hours</h2>
+                        <p>Monday-saturday: 8:00AM-8:00PM<br>
+                        Sunday: 10:00AM-6:00PM</p>
+                    </div>
+            </section>
+            <div class="chat">
+                <a href="https://wa.me/254727399619?text=Hi%20I%20want%20to%20order">
+    <button style="background:#25D366;color:white;padding:12px 18px;border:none;border-radius:10px;margin-top: 20px;">
+        💬 Click to chat instantly
+    </button>
+</a>
+            </div>
+            <p style="text-align: center;color: grey;" class="para">Prefer to send a message? Reach us on WhatsApp for fastest response</p>
+    </body>
+</html>

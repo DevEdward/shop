@@ -1,0 +1,355 @@
+<!doctype html>
+<html>
+    <head>
+        <style>
+            body{
+              background-color:#243868;
+                 margin:0;
+                 padding:0;
+                 color:white;
+                  font-family: 'Poppins', sans-serif;
+}
+nav{
+    margin-top:0px;
+    display:flex;
+  
+    align-items:center;
+    padding:15px 20px;
+    z-index: 9999;
+}
+.logo{
+    font-family:'Playfair Display', serif;
+    font-size:30px;
+    font-weight: bolder;
+}
+.navbar{
+   
+    text-decoration:none;
+    color:white;
+    margin-left:20px;
+    background-color:black;
+    padding: 5px;
+    border-radius: 10px;
+   
+}
+
+li{
+    
+    list-style-type: none;
+     transition: 0.3s;
+}
+li:hover{
+    transform: translateY(-5px);
+}
+
+
+ul{
+     display: flex;
+}
+#links{
+   margin-right: 50px;
+}
+.myslide{
+     color:#D4AF37;
+     font-size: 50px;
+
+     animation-name:Myslide;
+     animation-duration:5s;
+     animation-play-state:running;
+     animation-iteration-count:;
+     animation-delay:0s;
+}
+@keyframes Myslide{
+    from{
+        margin-right: 100%;
+        font-size: 0%;
+        opacity: 0;
+    
+    to{
+        margin-right:0%;
+        opacity: 1;
+    }}
+}
+.leftright{
+    display:flex;
+    gap:5px;
+}
+.left{
+    margin-top: 50px;
+    margin-left: 100px;
+
+}
+.right{
+    transition: 0.3s;
+}
+.right:hover{
+    transform: translateY(-5px);
+}
+.products{
+    display:flex;
+    gap:40px;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+    
+    
+}
+.divs{
+    text-align: center;
+     background:#111827;
+    padding:15px;
+    border-radius:15px;
+    text-align:center;
+    transition:0.3s;
+
+}
+.divs:hover{
+    transform:translateY(-5px);
+}
+.wazap{
+    background-color: rgb(7, 212, 7);
+    color: whitesmoke;
+    padding: 5px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+}
+.floating-btn{
+    font-size:20px;
+position: fixed;
+bottom: 200px;
+right: 20px;
+padding: 15px;
+border: none;
+border-radius: 20px;
+color: whitesmoke;
+background-color:rgb(7, 212, 7);
+z-index: 10000;
+
+}
+.floating-btn:hover{
+    transform:scale(1.05)
+}
+#directions{
+    display: flex;
+    gap: 60px;
+    margin-left: 200px;
+    text-align: center;
+    justify-content: center;
+}
+ol{
+    transform: scale(none);
+}
+
+.up{
+    position: fixed;
+    right: 20px;
+    text-align: center;
+    bottom: 10px;
+   
+}
+.tag{
+     background-color: #111827;
+    color: whitesmoke;
+    padding: 3px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: large;
+}
+.h22{
+text-align: center;
+font-size:40px;
+font-weight: bolder;
+margin-top: 60px;
+color: rgb(247, 193, 19);
+}
+@media (max-width:1200px){
+    .logo{
+        font-size: 40px;
+    }
+}
+@media (max-width:1200px){
+    li{
+        font-size: 30px;
+    }
+}
+@media (max-width:1200px){
+    .leftright{
+        display: grid;
+        gap:5px;
+        grid-template-columns: 500px 500px;
+        grid-template-rows: 1;
+       justify-content: center;
+       
+    }
+}
+@media (max-width:1200px){
+    .intro{
+        font-size:35px;
+    
+    }
+}
+@media (max-width:1200px){
+    .myslide{
+        font-size:60px;
+       
+    }
+}
+    @media (max-width:1200px){
+    .right img{
+        height: 500px;
+        width: 500px;
+    
+    }
+}  
+@media (max-width:1200px){
+    .h22{
+        font-size: 80px;
+        color: rgb(247, 193, 19);
+    }
+}     
+@media (max-width:1200px){
+    .ours{
+        font-size:40px;
+       
+    }
+} 
+@media (max-width:1200px){
+    .products{
+display: grid;
+gap: 20px;
+grid-template-columns: 800px;
+grid-template-rows:4;
+justify-content: center;
+margin-left: 100px;
+    }
+}  
+@media (max-width:1200px){
+    h3{
+        font-size:30px;
+        
+    }
+}  
+@media (max-width:1200px){
+    .money{
+        font-size:40px;
+        
+    }
+}  
+@media (max-width:1200px){
+    .wazap{
+     font-size: 35px;
+    }
+}  
+@media (max-width:1200px){
+    .products img{
+    height: 300px;
+    width: 300px;
+    }
+}  
+@media (max-width:1200px){
+    .directions{
+     justify-content: center;
+    }
+}  
+@media (max-width:1200px){
+    .floating-btn{
+      font-size: 35px;
+    }
+}
+@media (max-width:1200px){
+    .last{
+    font-size: 30px;
+    }
+}
+
+
+        </style>
+    </head>
+    <body>
+         <div id="content" style="text-align: center;"></div>
+       <nav >
+            <p class="logo">Velour Fragrance</p>
+            <div id="links">
+                <ul>
+                    <li><a href="home.html" class="navbar" >Home</a></li>
+                        <li><a href="products.html" class="navbar" >Products</a></li>
+                            <li><a href="about.html" class="navbar" >About</a></li>
+                                    <li><a href="contacts.html"class="navbar">Contacts</a></li>
+                                    
+                </ul>
+            </div>
+        </nav> 
+       
+        <section class="leftright">
+            <div class="left">
+                <h1 class="myslide">Luxury Fragrances & Body Care That Last All Day</h1>
+                   <p style="margin-top: 0px;" class="intro">Premium perfumes and body lotions delivered fast.
+                    <br> Order easily on WhatsApp.
+                <br><br>⭐⭐Loved by 500+customers.<br>
+                Pay on delivery available.</p>
+            </div>
+            <div class="right">
+                <img src="TOM.png" width="500" height="500" style="margin-top: -40px; margin-right: 80PX;">
+            </div>
+         
+        </section>
+        <h2 class="h22">
+            Best Sellers</h2>
+        <p style="text-align: center;" class="ours">Our most loved fragrances</p>
+        <section class="products">
+            <div  class="divs">
+                <img src="axes.png" width="200" height="200">
+                <h3>AXE</h3>
+                <P style="color: goldenrod;"  class="money">Ksh 500</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20AXE-%20Ksh500">
+                    <button class="wazap">Order</button></a>
+            </div>
+            <div  class="divs">
+                <img src="vale.png" width="200" height="200">
+                <h3>VALENTINO</h3>
+                <P style="color: goldenrod;"  class="money">Ksh 1,500</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20VALENTINO-%20Ksh1,500">
+                    <button class="wazap">Order</button></a>
+            </div>
+            <div class="divs">
+                <img src="VASELINE.png" width="200" height="200">
+                <h3>VASELINE</h3>
+                <P style="color: goldenrod;"  class="money">Ksh 1,000</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20VASELINE-%20Ksh1,000">
+                    <button class="wazap">Order</button></a>
+            </div>
+             <div class="divs">
+                <img src="LIP.png" width="200" height="200">
+                <h3>LIP </h3>
+                <P style="color: goldenrod;" class="money">Ksh 3,000</P>
+                <a href="http://wa.me/254727399619?text=Hi%20I%20want%20LIP-%20Ksh1,000">
+                    <button class="wazap">Order</button></a>
+            </div>
+          
+        </section>
+        <a href="http://wa.me/254727399619?text=Hi%20I%20want%20%20to%20order">
+            <button class="floating-btn">💬Chat</button></a>
+            <section id="directions">
+                <div class="how">
+                    <h4  style="font-size: 40px;color: gold;">How to order</h4>
+                    <p style="margin-top: -40px;color: grey;">
+                        Choose Product<br>
+                         Click Order =>WhatsApp<br>
+                          Send Message
+                           <br>Get Delivery
+                    </p>
+                </div>
+                 <div class="how">
+                    <h4 style="font-size: 40px;color: gold;">🔥Offer</h4>
+                    <p style="margin-top: -40px;color: grey;">
+                        Free delivery today<br>
+                         Limited stock available<br>
+                          Buy 2 get 1 free
+                          
+                    </p>
+                </div>
+
+            </section> 
+          <div class="up"><a href="#links" class="tag">Go to top</a></div>
+        </body>
+       </html>
